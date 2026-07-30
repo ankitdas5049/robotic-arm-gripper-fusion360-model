@@ -315,7 +315,3 @@ Please consider giving the repository a **Star ⭐**.
 It helps support future engineering projects and encourages continuous development.
 
 ---
-
-## 📜 License
-
-This project is licensed under the **MIT License**.
